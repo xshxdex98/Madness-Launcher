@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-05T09:44:12Z",
+  "generated": "2026-12-05T18:27:14Z",
   "announcements": [],
   "videos": [
     {
@@ -476,11 +476,11 @@
       "race": -1,
       "race_name": "Grant Park Parade",
       "difficulty": "pro",
-      "seconds": 33.73,
+      "seconds": 33.67,
       "username": "fatiyesman",
-      "set_at": "2024-03-31",
+      "set_at": "2026-12-05",
       "source": "speedrun.com",
-      "url": "https://www.speedrun.com/midtown1/runs/m7n7904z"
+      "url": "https://www.speedrun.com/midtown1/runs/yd76n4xy"
     },
     {
       "game": "mm1",
@@ -970,11 +970,11 @@
       "race": -1,
       "race_name": "Riverside Run",
       "difficulty": "pro",
-      "seconds": 73.33,
+      "seconds": 73.26,
       "username": "fatiyesman",
-      "set_at": "2026-10-22",
+      "set_at": "2026-11-15",
       "source": "speedrun.com",
-      "url": "https://www.speedrun.com/midtown1/runs/mknx1v5m"
+      "url": "https://www.speedrun.com/midtown1/runs/mrgjr2gz"
     },
     {
       "game": "mm1",
