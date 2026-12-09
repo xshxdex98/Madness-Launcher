@@ -1,8 +1,17 @@
 {
   "version": 1,
-  "generated": "2026-12-08T15:58:22Z",
+  "generated": "2026-12-09T01:42:03Z",
   "announcements": [],
   "videos": [
+    {
+      "id": "Ip28vIIIRWo",
+      "title": "Madness Crew Colors Ultimate is HERE! | Beta 1 Release!",
+      "channel": "Panoz",
+      "published": "2026-12-09T00:50:35+00:00",
+      "url": "https://www.youtube.com/watch?v=Ip28vIIIRWo",
+      "thumbnail": "https://i.ytimg.com/vi/Ip28vIIIRWo/mqdefault.jpg",
+      "source": "youtube"
+    },
     {
       "id": "vbMtrxtO43U",
       "title": "Midtown Madness: Cops & Robbers #58",
@@ -82,15 +91,6 @@
       "published": "2026-10-21T05:24:05+00:00",
       "url": "https://www.youtube.com/watch?v=sm2637P54lA",
       "thumbnail": "https://i.ytimg.com/vi/sm2637P54lA/mqdefault.jpg",
-      "source": "youtube"
-    },
-    {
-      "id": "A4PqB4bq4n4",
-      "title": "Midtown Madness 1: City Central Cadillac Speedrun (1:20:74)",
-      "channel": "Panoz",
-      "published": "2026-10-20T22:25:08+00:00",
-      "url": "https://www.youtube.com/watch?v=A4PqB4bq4n4",
-      "thumbnail": "https://i.ytimg.com/vi/A4PqB4bq4n4/mqdefault.jpg",
       "source": "youtube"
     },
     {
