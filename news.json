@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-11T10:20:39Z",
+  "generated": "2026-12-12T03:35:11Z",
   "announcements": [],
   "videos": [
     {
@@ -476,11 +476,11 @@
       "race": -1,
       "race_name": "Grant Park Parade",
       "difficulty": "pro",
-      "seconds": 33.67,
+      "seconds": 33.64,
       "username": "fatiyesman",
-      "set_at": "2026-12-05",
+      "set_at": "2026-12-07",
       "source": "speedrun.com",
-      "url": "https://www.speedrun.com/midtown1/runs/yd76n4xy"
+      "url": "https://www.speedrun.com/midtown1/runs/meqovr0m"
     },
     {
       "game": "mm1",
@@ -840,11 +840,11 @@
       "race": -1,
       "race_name": "Perimeter Perils",
       "difficulty": "pro",
-      "seconds": 148.1,
-      "username": "xVJx",
-      "set_at": "2025-09-27",
+      "seconds": 143.89,
+      "username": "fatiyesman",
+      "set_at": "2026-12-05",
       "source": "speedrun.com",
-      "url": "https://www.speedrun.com/midtown1/runs/m7v99vem"
+      "url": "https://www.speedrun.com/midtown1/runs/y61lgopm"
     },
     {
       "game": "mm1",
@@ -1100,11 +1100,11 @@
       "race": -1,
       "race_name": "City Central",
       "difficulty": "pro",
-      "seconds": 82.83,
+      "seconds": 82.54,
       "username": "fatiyesman",
-      "set_at": "2026-09-17",
+      "set_at": "2026-12-05",
       "source": "speedrun.com",
-      "url": "https://www.speedrun.com/midtown1/runs/zxrq8l8z"
+      "url": "https://www.speedrun.com/midtown1/runs/zg5k630y"
     },
     {
       "game": "mm1",
