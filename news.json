@@ -1,8 +1,17 @@
 {
   "version": 1,
-  "generated": "2026-12-16T15:02:06Z",
+  "generated": "2026-12-16T22:38:56Z",
   "announcements": [],
   "videos": [
+    {
+      "id": "tLYvOEN0biM",
+      "title": "Midtown Madness 1: Beat the Bridges with the Madness Crew!",
+      "channel": "Panoz",
+      "published": "2026-12-16T19:52:06+00:00",
+      "url": "https://www.youtube.com/watch?v=tLYvOEN0biM",
+      "thumbnail": "https://i.ytimg.com/vi/tLYvOEN0biM/mqdefault.jpg",
+      "source": "youtube"
+    },
     {
       "id": "Ip28vIIIRWo",
       "title": "Madness Crew Colors Ultimate is HERE! | Beta 1 Release!",
@@ -82,15 +91,6 @@
       "published": "2026-10-21T06:14:43+00:00",
       "url": "https://www.youtube.com/watch?v=rbwR5E-XfMU",
       "thumbnail": "https://i.ytimg.com/vi/rbwR5E-XfMU/mqdefault.jpg",
-      "source": "youtube"
-    },
-    {
-      "id": "sm2637P54lA",
-      "title": "Midtown Madness 1: Riverside Run Amateur (1:25:45)",
-      "channel": "Panoz",
-      "published": "2026-10-21T05:24:05+00:00",
-      "url": "https://www.youtube.com/watch?v=sm2637P54lA",
-      "thumbnail": "https://i.ytimg.com/vi/sm2637P54lA/mqdefault.jpg",
       "source": "youtube"
     },
     {
