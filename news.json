@@ -1,8 +1,17 @@
 {
   "version": 1,
-  "generated": "2026-12-17T15:50:18Z",
+  "generated": "2026-12-17T20:16:01Z",
   "announcements": [],
   "videos": [
+    {
+      "id": "Bd7agwmmqqo",
+      "title": "Midtown Madness 1: Heart Breaker with the Madness Crew! #17 | My New Stock Car!",
+      "channel": "Panoz",
+      "published": "2026-12-17T19:58:06+00:00",
+      "url": "https://www.youtube.com/watch?v=Bd7agwmmqqo",
+      "thumbnail": "https://i.ytimg.com/vi/Bd7agwmmqqo/mqdefault.jpg",
+      "source": "youtube"
+    },
     {
       "id": "tLYvOEN0biM",
       "title": "Midtown Madness 1: Beat the Bridges with the Madness Crew!",
@@ -82,15 +91,6 @@
       "published": "2026-10-21T19:43:14+00:00",
       "url": "https://www.youtube.com/watch?v=89ZpQt1hGYE",
       "thumbnail": "https://i.ytimg.com/vi/89ZpQt1hGYE/mqdefault.jpg",
-      "source": "youtube"
-    },
-    {
-      "id": "rbwR5E-XfMU",
-      "title": "Midtown Madness 1: Beginner's Luck Cadillac Speedrun  (0:40:82)",
-      "channel": "Panoz",
-      "published": "2026-10-21T06:14:43+00:00",
-      "url": "https://www.youtube.com/watch?v=rbwR5E-XfMU",
-      "thumbnail": "https://i.ytimg.com/vi/rbwR5E-XfMU/mqdefault.jpg",
       "source": "youtube"
     },
     {
