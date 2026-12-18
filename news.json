@@ -1,8 +1,17 @@
 {
   "version": 1,
-  "generated": "2026-12-18T15:35:30Z",
+  "generated": "2026-12-18T23:42:41Z",
   "announcements": [],
   "videos": [
+    {
+      "id": "9zmTXa_2AOc",
+      "title": "Midtown Madness: Cops & Robbers #59 | TWO MATCHES!",
+      "channel": "Panoz",
+      "published": "2026-12-18T22:24:14+00:00",
+      "url": "https://www.youtube.com/watch?v=9zmTXa_2AOc",
+      "thumbnail": "https://i.ytimg.com/vi/9zmTXa_2AOc/mqdefault.jpg",
+      "source": "youtube"
+    },
     {
       "id": "Bd7agwmmqqo",
       "title": "Midtown Madness 1: Heart Breaker with the Madness Crew! #17 | My New Stock Car!",
@@ -82,15 +91,6 @@
       "published": "2026-10-24T14:05:58+00:00",
       "url": "https://www.youtube.com/watch?v=fuuryLUuB_g",
       "thumbnail": "https://i.ytimg.com/vi/fuuryLUuB_g/mqdefault.jpg",
-      "source": "youtube"
-    },
-    {
-      "id": "89ZpQt1hGYE",
-      "title": "Midtown Madness 1: Dearborn Dash Cadillac Speedrun (0:27:95)",
-      "channel": "Panoz",
-      "published": "2026-10-21T19:43:14+00:00",
-      "url": "https://www.youtube.com/watch?v=89ZpQt1hGYE",
-      "thumbnail": "https://i.ytimg.com/vi/89ZpQt1hGYE/mqdefault.jpg",
       "source": "youtube"
     },
     {
