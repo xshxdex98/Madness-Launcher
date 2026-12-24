@@ -1,8 +1,17 @@
 {
   "version": 1,
-  "generated": "2026-12-24T14:46:20Z",
+  "generated": "2026-12-24T20:19:35Z",
   "announcements": [],
   "videos": [
+    {
+      "id": "0Kt8k_LtqtY",
+      "title": "Midtown Madness: Cops & Robbers #60 | I need to pee!",
+      "channel": "Panoz",
+      "published": "2026-12-24T19:03:50+00:00",
+      "url": "https://www.youtube.com/watch?v=0Kt8k_LtqtY",
+      "thumbnail": "https://i.ytimg.com/vi/0Kt8k_LtqtY/mqdefault.jpg",
+      "source": "youtube"
+    },
     {
       "id": "9zmTXa_2AOc",
       "title": "Midtown Madness: Cops & Robbers #59 | TWO MATCHES!",
@@ -82,15 +91,6 @@
       "published": "2026-10-25T00:10:00+00:00",
       "url": "https://www.youtube.com/watch?v=laAGuguMAjQ",
       "thumbnail": "https://i.ytimg.com/vi/laAGuguMAjQ/mqdefault.jpg",
-      "source": "youtube"
-    },
-    {
-      "id": "fuuryLUuB_g",
-      "title": "Midtown Madness 1: A CRAZY Multiplayer Session from October 17th, 2021!",
-      "channel": "Panoz",
-      "published": "2026-10-24T14:05:58+00:00",
-      "url": "https://www.youtube.com/watch?v=fuuryLUuB_g",
-      "thumbnail": "https://i.ytimg.com/vi/fuuryLUuB_g/mqdefault.jpg",
       "source": "youtube"
     },
     {
