@@ -1,8 +1,17 @@
 {
   "version": 1,
-  "generated": "2027-01-01T02:47:09Z",
+  "generated": "2027-01-01T10:39:17Z",
   "announcements": [],
   "videos": [
+    {
+      "id": "S3haKc6KVgo",
+      "title": "Midtown Madness 1: Heart Breaker with the Madness Crew! #18 | This Mustang is FAST! Happy New Year!",
+      "channel": "Panoz",
+      "published": "2027-01-01T06:00:08+00:00",
+      "url": "https://www.youtube.com/watch?v=S3haKc6KVgo",
+      "thumbnail": "https://i.ytimg.com/vi/S3haKc6KVgo/mqdefault.jpg",
+      "source": "youtube"
+    },
     {
       "id": "U6so8yMf-Xk",
       "title": "Merry Christmas from the Madness Crew! 2026",
@@ -82,15 +91,6 @@
       "published": "2026-10-30T23:46:26+00:00",
       "url": "https://www.youtube.com/watch?v=TWmhPX4dhYA",
       "thumbnail": "https://i.ytimg.com/vi/TWmhPX4dhYA/mqdefault.jpg",
-      "source": "youtube"
-    },
-    {
-      "id": "k-J6379ZQeQ",
-      "title": "Midtown Madness 1: Dearborn Dash City Bus Speedrun #3 (0:36:36)",
-      "channel": "Panoz",
-      "published": "2026-10-25T06:34:02+00:00",
-      "url": "https://www.youtube.com/watch?v=k-J6379ZQeQ",
-      "thumbnail": "https://i.ytimg.com/vi/k-J6379ZQeQ/mqdefault.jpg",
       "source": "youtube"
     },
     {
